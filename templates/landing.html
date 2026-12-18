@@ -5,60 +5,57 @@
 {% block meta_description %}Log expenses in seconds, see category breakdowns, and filter spending by any date range. Spendly is a free, simple expense tracker.{% endblock %}
 {% block og_title %}Spendly — Track Every Rupee{% endblock %}
 
+{% block head %}<link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">{% endblock %}
+
 {% block content %}
 
 <section class="hero">
     <div class="hero-inner">
-        <div class="hero-badge">Personal Finance Tracker</div>
+        <div class="hero-badge">Free to use · No credit card needed</div>
         <h1 class="hero-title">
-            Know where your<br>
-            <em>money goes</em>
+            <span>Track every rupee.</span>
+            <span class="hero-title-accent">Know where it goes.</span>
         </h1>
         <p class="hero-subtitle">
-            Log expenses, understand your spending patterns,
-            and take control of your financial life —
-            one transaction at a time.
+            Spendly helps you log expenses, spot patterns, and stay on budget — without the spreadsheet headache.
         </p>
         <div class="hero-actions">
-            <a href="{{ url_for('register') }}" class="btn-primary">Start tracking free</a>
-            <a href="{{ url_for('login') }}" class="btn-ghost">Sign in</a>
+            <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
+            <a href="#how-it-works" class="btn-ghost">See how it works</a>
         </div>
-        <p class="hero-note">Free to use · No credit card · Takes under a minute to set up</p>
     </div>
     <div class="hero-visual">
-        <div class="mock-card">
-            <div class="mock-card-header">
-                <span class="mock-label">March 2026</span>
-                <span class="mock-total">₹12,450</span>
+        <div class="dash">
+            <div class="dash-dots"><span></span><span></span><span></span></div>
+            <div class="dash-stats">
+                <div class="dash-card">
+                    <span class="dash-label">This month</span>
+                    <span class="dash-value">₹18,240</span>
+                    <span class="dash-sub up">+12% vs last</span>
+                </div>
+                <div class="dash-card">
+                    <span class="dash-label">Budget left</span>
+                    <span class="dash-value">₹6,760</span>
+                    <span class="dash-sub good">43% remaining</span>
+                </div>
+                <div class="dash-card">
+                    <span class="dash-label">Transactions</span>
+                    <span class="dash-value">34</span>
+                    <span class="dash-sub">this month</span>
+                </div>
             </div>
-            <div class="mock-bars">
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Bills</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar" style="width: 72%"></div>
-                    </div>
-                    <span class="mock-amt">₹4,500</span>
+            <div class="dash-bars">
+                <div class="dash-row">
+                    <span class="dash-row-label">Food</span>
+                    <div class="dash-track"><span class="dash-fill food" style="width: 72%"></span></div>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Food</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-2" style="width: 52%"></div>
-                    </div>
-                    <span class="mock-amt">₹3,200</span>
+                <div class="dash-row">
+                    <span class="dash-row-label">Travel</span>
+                    <div class="dash-track"><span class="dash-fill travel" style="width: 48%"></span></div>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Health</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-3" style="width: 33%"></div>
-                    </div>
-                    <span class="mock-amt">₹2,050</span>
-                </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Transport</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-4" style="width: 28%"></div>
-                    </div>
-                    <span class="mock-amt">₹1,800</span>
+                <div class="dash-row">
+                    <span class="dash-row-label">Bills</span>
+                    <div class="dash-track"><span class="dash-fill bills" style="width: 38%"></span></div>
                 </div>
             </div>
         </div>
