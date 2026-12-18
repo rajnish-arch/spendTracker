@@ -4,6 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Spendly{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}Spendly is a simple personal expense tracker. Log spending, see where your money goes, and take control of your finances.{% endblock %}">
+    <meta name="theme-color" content="#f7f6f3">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{% block og_title %}Spendly{% endblock %}">
+    <meta property="og:description" content="Track every rupee. Own your finances.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' fill='%231a472a'%3E%E2%97%88%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -12,20 +18,24 @@
 </head>
 <body>
 
-    <nav class="navbar">
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <nav class="navbar" aria-label="Main navigation">
         <div class="nav-inner">
             <a href="{{ url_for('landing') }}" class="nav-brand">
                 <span class="brand-icon">◈</span>
                 <span class="brand-name">Spendly</span>
             </a>
             <div class="nav-links">
+                <a href="{{ url_for('landing') }}#features" class="nav-anchor">Features</a>
+                <a href="{{ url_for('landing') }}#how-it-works" class="nav-anchor">How it works</a>
                 <a href="{{ url_for('login') }}">Sign in</a>
                 <a href="{{ url_for('register') }}" class="nav-cta">Get started</a>
             </div>
         </div>
     </nav>
 
-    <main class="main-content">
+    <main class="main-content" id="main">
         {% block content %}{% endblock %}
     </main>
 
@@ -34,6 +44,10 @@
             <span class="brand-icon">◈</span>
             <span class="footer-name">Spendly</span>
             <p class="footer-copy">Track every rupee. Own your finances.</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="#">Terms and Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </nav>
         </div>
     </footer>
 

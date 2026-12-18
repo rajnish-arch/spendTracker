@@ -2,6 +2,9 @@
 
 {% block title %}Spendly — Track Every Rupee{% endblock %}
 
+{% block meta_description %}Log expenses in seconds, see category breakdowns, and filter spending by any date range. Spendly is a free, simple expense tracker.{% endblock %}
+{% block og_title %}Spendly — Track Every Rupee{% endblock %}
+
 {% block content %}
 
 <section class="hero">
@@ -20,6 +23,7 @@
             <a href="{{ url_for('register') }}" class="btn-primary">Start tracking free</a>
             <a href="{{ url_for('login') }}" class="btn-ghost">Sign in</a>
         </div>
+        <p class="hero-note">Free to use · No credit card · Takes under a minute to set up</p>
     </div>
     <div class="hero-visual">
         <div class="mock-card">
@@ -61,7 +65,7 @@
     </div>
 </section>
 
-<section class="features">
+<section class="features" id="features">
     <div class="features-inner">
         <div class="feature-card">
             <div class="feature-icon">₹</div>
@@ -81,10 +85,33 @@
     </div>
 </section>
 
+<section class="steps" id="how-it-works">
+    <div class="steps-inner">
+        <h2 class="section-title">Up and running in three steps</h2>
+        <ol class="steps-list">
+            <li class="step">
+                <span class="step-num">1</span>
+                <h3 class="step-title">Create your account</h3>
+                <p class="step-body">Sign up with just your name, email and a password.</p>
+            </li>
+            <li class="step">
+                <span class="step-num">2</span>
+                <h3 class="step-title">Add your expenses</h3>
+                <p class="step-body">Record what you spent, the category and the date as it happens.</p>
+            </li>
+            <li class="step">
+                <span class="step-num">3</span>
+                <h3 class="step-title">See the full picture</h3>
+                <p class="step-body">Review totals and category breakdowns to spot where to cut back.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
 <section class="cta-section">
     <div class="cta-inner">
         <h2 class="cta-title">Ready to take control?</h2>
-        <p class="cta-body">Join thousands of people who track their expenses with Spendly.</p>
+        <p class="cta-body">Start logging your expenses today and see where every rupee goes.</p>
         <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
     </div>
 </section>
